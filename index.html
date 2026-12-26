@@ -18,6 +18,7 @@
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="description" content="Legacy Clans community">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Legacy Clans">
@@ -54,7 +55,7 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
-  <script src="https://unpkg.com/@peertube/embed-api/build/player.min.js" defer></script>
+  <script src="https://unpkg.com/@peertube/embed-api/build/player.min.js" crossorigin="anonymous" defer></script>
   <script>
     (function () {
       const players = new Map();
